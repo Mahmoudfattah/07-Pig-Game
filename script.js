@@ -52,7 +52,7 @@ btnHold.addEventListener('click', function () {
       score[activePlayer];
     document.getElementById(`current--${activePlayer}`).textContent = 0;
 
-    if (score[activePlayer] >= 10) {
+    if (score[activePlayer] >= 20) {
       playing = false;
       document
         .querySelector(`.player--${activePlayer}`)
