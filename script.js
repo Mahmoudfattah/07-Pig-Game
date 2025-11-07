@@ -16,7 +16,7 @@ diceEl.classList.add('hidden');
 
 let currentScore = 0;
 let score = [0, 0];
-let activePlayer = 0;
+let activePlayer = 0; 
 let playing = true;
 
 const switchPlayer = function () {
@@ -52,7 +52,7 @@ btnHold.addEventListener('click', function () {
       score[activePlayer];
     document.getElementById(`current--${activePlayer}`).textContent = 0;
 
-    if (score[activePlayer] >= 50) {
+    if (score[activePlayer] >= 10) {
       playing = false;
       document
         .querySelector(`.player--${activePlayer}`)
@@ -68,7 +68,9 @@ btnHold.addEventListener('click', function () {
 });
 
 btnNew.addEventListener('click', function () {
-  document.querySelector(`#score--${activePlayer}`).textContent = 0;
+  // document.querySelector(`#score--${activePlayer}`).textContent = 0;
+  score0El.textContent = 0;
+score1El.textContent = 0;
   document
     .querySelector(`.player--${activePlayer}`)
     .classList.remove('player--winner');
